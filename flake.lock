@@ -1494,11 +1494,11 @@
         "stylix": "stylix"
       },
       "locked": {
-        "lastModified": 1795094056,
-        "narHash": "sha256-W4V3/KWniUEM+Dis0/SGmzekYRqbuyG94UuHIn6gfqU=",
+        "lastModified": 1795188411,
+        "narHash": "sha256-jwhIr9J+eDp0Dn3nM7XhEiHK5OBO1wY/u/Ke23ZSWD4=",
         "owner": "cgubbin",
         "repo": "nix-config",
-        "rev": "5bd212f853aac4a15cffd07b1a83ba1efa5490c0",
+        "rev": "f1ccb70b93e7cd48eabae89394285c1a7099df1d",
         "type": "github"
       },
       "original": {
@@ -1547,11 +1547,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795168384,
-        "narHash": "sha256-aQ4Ns5O78Pg6B1i2hNRbI1HpRtnZst/jW34MSOOeaX4=",
+        "lastModified": 1768186348,
+        "narHash": "sha256-nkpIe3zkpeoFuOl8xBpexulECsHLQ9Ljg1gW3bPCjSI=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "a5c999945da3991d7aa3cc2a6075cfd22bd387e9",
+        "rev": "af69e497567a5945a64057717bc9b17c8478097e",
         "type": "github"
       },
       "original": {
