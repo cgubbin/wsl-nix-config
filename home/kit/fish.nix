@@ -919,9 +919,9 @@
       aws = lib.getExe config.programs.awscli.package;
     in {
       which = "readlink -f (type -p $argv)";
-      rebuild-kit = "cd /home/kit/config && nixos-rebuild switch --flake .#work --target-host kit@work --use-remote-sudo --impure";
-      rebuild-sys = "${nh} os switch /home/kit/config";
-      update-sys = "${nh} os switch /home/kit/confi --update";
+      rebuild-kit = "cd /home/kit/system/config && nixos-rebuild switch --flake .#work --target-host kit@work --use-remote-sudo --impure";
+      rebuild-sys = "${nh} os switch /home/kit/system/config";
+      update-sys = "${nh} os switch /home/kit/system/config --update";
 
       vim = "nvim";
 
