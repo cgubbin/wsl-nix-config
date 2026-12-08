@@ -1487,11 +1487,11 @@
         "stylix": "stylix"
       },
       "locked": {
-        "lastModified": 1796656820,
-        "narHash": "sha256-WqhbwBr3/hoRT+HjhlQUtHtUBAJlxnSHaCWonfxaUXY=",
+        "lastModified": 1796739568,
+        "narHash": "sha256-xHbKG8+7fNlTIiTzWBUFB2DIqgvxhXAyKBZWzj3Fstw=",
         "owner": "cgubbin",
         "repo": "nix-config",
-        "rev": "0bac456d6b67dccfe475a322eff2f572d68a0975",
+        "rev": "faec4a74574f488da10f220d2a653c7121d9d815",
         "type": "github"
       },
       "original": {
