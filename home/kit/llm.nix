@@ -9,6 +9,7 @@
     inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.beads-rust
     inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.beads-viewer
     inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.codegraph
+    inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.entire
     inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.gitnexus
     inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.herdr
     inputs.starter.inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.mindwalk

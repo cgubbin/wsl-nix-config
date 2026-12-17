@@ -11,7 +11,7 @@
     };
     import-tree.url = "github:denful/import-tree";
     kuiui = {
-      url = "git+ssh://git@github.com/wave-photonics/kuiui.git?ref=meep_optimiser_2";
+      url = "git+ssh://git@github.com/wave-photonics/kuiui.git?ref=main";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-secrets = {
