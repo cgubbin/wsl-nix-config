@@ -27,6 +27,10 @@
       # under useGlobalPkgs (they only theme GNOME/GTK bits anyway)
       overlays.enable = false;
 
+      # Stylix master still reports release 26.11 while home-manager
+      # unstable is 27.05; nothing newer exists upstream yet
+      enableReleaseChecks = false;
+
       targets = {
         # Disable desktop environments that require D-Bus activation hooks
         gnome.enable = false;
@@ -35,6 +39,9 @@
         eog.enable = false;
         gnome-text-editor.enable = false;
         rofi.enable = false;
+        # No window manager on WSL; its module also sets the renamed
+        # wayland.windowManager.river option
+        river.enable = false;
 
         # Disable global GTK/Qt themes (these break on headless WSL)
         gtk.enable = false;
